@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f7f1" />
+    <meta name="description" content="拾光集是面向校园同学的闲置循环平台，发现好物、发布闲置，在校内完成安心交易。" />
+    <meta name="color-scheme" content="light" />
+    <title>拾光集 · 校园闲置循环平台</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <!--
+      When this source entry is opened directly with VS Code Live Server,
+      Vite is not running and Vue SFC files cannot be loaded by the browser.
+      Send that case to the already-built static entry. Vite's dev server uses
+      the root URL and continues to load src/main.js for HMR.
+    -->
+    <script>
+      if (location.pathname.endsWith('/index.html') && !location.pathname.includes('/dist/')) {
+        location.replace('./dist/index.html')
+      }
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
