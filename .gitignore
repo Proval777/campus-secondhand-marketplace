@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.idea/
+.run/
+.vscode/
+*.iml
+*.log
+*.mv.db
+*.trace.db
+node_modules/
+/校园闲置前端/dist/
+/校园闲置后端/data/
+/项目申请表.docx
+/校园闲置物品智能交易与高并发服务平台.docx
+/deploy/private/
+/backups/
